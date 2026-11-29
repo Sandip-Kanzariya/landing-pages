@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#213b33"><meta name="description" content="Browse Maison Elan's perfume catalogue by designer, scent family, and personal style. Discover fragrance notes and enquire for details.">
+  <title>The fragrance collection | Maison Elan</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+  <script defer src="catalog.js"></script><script defer src="site.js"></script>
+</head>
+<body data-page="shop">
+  <a class="skip-link" href="#main">Skip to content</a><header data-header></header>
+  <main id="main">
+    <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>The collection</span></div>
+    <section class="catalogue-intro"><div><p class="eyebrow">A WORLD WAITING TO BE DISCOVERED</p><h1>The fragrance collection</h1><p>From the instantly familiar to the beautifully unexpected.<br>Find a fragrance that tells your story.</p></div><img src="images/no5.jpg" width="1400" height="1705" alt="Chanel N°5 on warm ivory satin"></section>
+    <section class="catalogue-section">
+      <div class="catalogue-toolbar"><button class="filter-toggle" type="button" aria-expanded="false" aria-controls="catalogue-filters"><i data-icon="filter"></i> FILTERS</button><p id="product-count" role="status"></p><label class="sort-label">SORT BY <select id="sort"><option value="featured">Our selection</option><option value="name">Name: A–Z</option><option value="designer">Designer: A–Z</option></select></label></div>
+      <div class="catalogue-layout">
+        <aside class="catalogue-filters" id="catalogue-filters" aria-label="Filter fragrances">
+          <div class="filter-heading"><h2>Refine your discovery</h2><button type="button" data-reset>Clear all</button></div>
+          <label class="catalogue-search">FIND A FRAGRANCE<input id="catalogue-search" type="search" placeholder="Name, designer, or note..." autocomplete="off"></label>
+          <fieldset><legend>SCENT FAMILY</legend><div data-family-filters></div></fieldset>
+          <fieldset><legend>DESIGNER</legend><div data-designer-filters></div></fieldset>
+          <fieldset><legend>DISCOVER FOR</legend><label class="check-row"><input type="radio" name="audience" value="" checked><span>Everyone</span></label><label class="check-row"><input type="radio" name="audience" value="For her"><span>For her</span></label><label class="check-row"><input type="radio" name="audience" value="For him"><span>For him</span></label><label class="check-row"><input type="radio" name="audience" value="Unisex"><span>Unisex</span></label></fieldset>
+          <div class="filter-help"><i data-icon="message"></i><h3>A little guidance?</h3><p>Tell us the notes you love.<br>We’ll help you explore.</p><a href="contact.html?topic=Fragrance+guidance">START A CONVERSATION &#8594;</a></div>
+        </aside>
+        <div class="catalogue-results"><div class="active-filters" id="active-filters" aria-label="Active filters"></div><div class="product-grid catalog-grid" data-catalogue></div><div class="empty-state" id="empty-state" hidden><i data-icon="search"></i><h2>A new direction, perhaps?</h2><p>No fragrances match those filters. Try another note or explore the full collection.</p><button class="button button-dark" type="button" data-reset>RESET FILTERS <span aria-hidden="true">&#8594;</span></button></div><p class="catalogue-footnote">Explore online, enquire personally. No online checkout.</p></div>
+      </div>
+      <noscript><p class="notice">Please enable JavaScript to view and filter the catalogue.</p></noscript>
+    </section>
+  </main><footer data-footer></footer>
+</body>
+</html>
