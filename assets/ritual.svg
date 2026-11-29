@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e9e4d3"/><stop offset=".6" stop-color="#d6d0b8"/><stop offset="1" stop-color="#b5b393"/></linearGradient>
+    <linearGradient id="glass" x1="0" x2="1"><stop stop-color="#666b40"/><stop offset=".08" stop-color="#c7c590"/><stop offset=".18" stop-color="#8f925b"/><stop offset=".7" stop-color="#969969"/><stop offset=".95" stop-color="#515938"/><stop offset="1" stop-color="#9da06b"/></linearGradient>
+    <linearGradient id="cap" x1="0" x2="1"><stop stop-color="#272a23"/><stop offset=".3" stop-color="#555747"/><stop offset="1" stop-color="#25291f"/></linearGradient>
+    <filter id="shadow"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".035"/></feComponentTransfer><feBlend in="SourceGraphic" mode="multiply"/></filter>
+    <linearGradient id="leaf"><stop stop-color="#374b30"/><stop offset=".5" stop-color="#6b7950"/><stop offset="1" stop-color="#929873"/></linearGradient>
+  </defs>
+  <g filter="url(#grain)">
+    <path fill="url(#bg)" d="M0 0h900v900H0z"/>
+    <path d="M-100 440 450-100h260L-40 625Z" fill="#fffbe8" opacity=".34"/>
+    <path d="m-100 682 824-782h74L-30 794Z" fill="#fffbe8" opacity=".24"/>
+    <path d="M480 900Q680 520 920 508v392Z" fill="#e6dfc8"/>
+    <path d="M628 624 879 781l-79 118-281-174Z" fill="#6d7052" opacity=".27" filter="url(#shadow)"/>
+    <g transform="translate(435 258) rotate(19 120 220)">
+      <rect x="83" y="90" width="79" height="49" rx="7" fill="#afa575"/>
+      <rect x="62" y="0" width="121" height="109" rx="8" fill="url(#cap)"/>
+      <g stroke="#a3a58a" opacity=".17"><path d="M73 8v92m8-92v92m8-92v92m8-92v92m8-92v92m8-92v92m8-92v92m8-92v92m8-92v92m8-92v92m8-92v92m8-92v92m8-92v92"/></g>
+      <path d="M42 145q5-22 29-23h102q24 1 29 23l13 22v237q0 24-25 26H53q-25-2-25-26V167Z" fill="url(#glass)" stroke="#787c50" stroke-width="2"/>
+      <path d="M44 154q-8 18-8 30v207" fill="none" stroke="#e4e2ac" stroke-width="4" opacity=".6"/>
+      <rect x="51" y="199" width="141" height="170" fill="#f1eddd"/>
+      <g fill="#3e4333" text-anchor="middle"><text x="120" y="250" font-family="Georgia,serif" font-size="39" letter-spacing="-3">serein.</text><path d="M68 270h106" stroke="#9b9e81" stroke-width=".7"/><text x="121" y="298" font-family="Georgia,serif" font-size="17">Quiet Woods</text><text x="121" y="321" font-family="Arial,sans-serif" font-size="6" letter-spacing="2">EAU DE PARFUM</text><text x="121" y="351" font-family="Arial,sans-serif" font-size="6">50 ml / 1.7 fl. oz.</text></g>
+    </g>
+    <g opacity=".15" transform="translate(14 30)" filter="url(#shadow)" fill="#34472c"><path d="M-20 835Q230 365 440 90" stroke="#34472c" stroke-width="13" fill="none"/><ellipse cx="80" cy="647" rx="27" ry="92" transform="rotate(-30 80 647)"/><ellipse cx="195" cy="580" rx="26" ry="98" transform="rotate(49 195 580)"/><ellipse cx="181" cy="424" rx="26" ry="89" transform="rotate(-30 181 424)"/><ellipse cx="303" cy="355" rx="24" ry="87" transform="rotate(50 303 355)"/><ellipse cx="306" cy="226" rx="24" ry="83" transform="rotate(-22 306 226)"/></g>
+    <g fill="url(#leaf)" stroke="#65714a" stroke-width="1">
+      <path d="M-20 835Q200 443 425 80" stroke="#64704b" stroke-width="5" fill="none"/>
+      <path d="M84 655Q-7 596 40 489q67 63 44 166Z"/><path d="M113 605q41-119 161-117-18 91-161 117Z"/>
+      <path d="M177 490Q81 429 124 332q67 52 53 158Z"/><path d="M203 446q38-110 159-115-29 83-159 115Z"/>
+      <path d="M265 342q-75-58-42-148 59 50 42 148Z"/><path d="M298 282q37-103 135-111-22 76-135 111Z"/>
+      <path d="M347 197q-65-56-29-137 55 48 29 137Z"/><path d="M381 144q11-83 74-123 19 66-74 123Z"/>
+      <g stroke="#c0c6a0" stroke-width="1" opacity=".4"><path d="m83 644-40-140m78 95 136-102m-82-17-48-135m87 93 128-96m-73-13-42-121m76 66 112-92m-69 2-23-105"/></g>
+    </g>
+    <text x="594" y="137" fill="#778064" font-family="Georgia,serif" font-style="italic" font-size="23" transform="rotate(8 594 137)">a quieter kind of ritual.</text>
+  </g>
+</svg>

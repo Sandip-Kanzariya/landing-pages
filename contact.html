@@ -1,28 +1,40 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#213b33"><meta name="description" content="Get in touch with Maison Elan for fragrance guidance, product enquiries, gifting, and partnerships.">
-  <title>A personal conversation | Maison Elan</title>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
-  <script defer src="catalog.js"></script><script defer src="site.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ef">
+  <meta name="description" content="Start a conversation with Serein about fragrance notes, gifting, or brand enquiries.">
+  <title>Get in touch | Serein</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
 </head>
-<body data-page="contact">
-  <a class="skip-link" href="#main">Skip to content</a><header data-header></header>
-  <main id="main"><div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Contact</span></div>
-    <section class="page-intro contact-intro"><p class="eyebrow">THE NEXT STEP IS PERSONAL</p><h1>Let’s talk fragrance.</h1><p>A question, a recommendation, or a thoughtful gift.<br>Every discovery starts with a conversation.</p></section>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="announcement">A little less ordinary. A little more you.</div>
+  <header class="site-header" data-header></header>
+  <main id="main">
     <section class="contact-layout section">
-      <aside class="contact-aside"><img src="images/no5.jpg" alt="The warmth of Chanel N°5 on soft satin" width="1400" height="1705"><div class="contact-aside-copy"><p class="eyebrow">THE FRAGRANCE CONCIERGE</p><h2>Good questions.<br>Beautiful discoveries.</h2><p>Tell us the scents you enjoy, the occasion you have in mind, or the fragrance you would like to know more about.</p><div class="contact-address" data-contact-address></div></div></aside>
-      <div class="contact-form-wrap"><h2>How can we help?</h2><p class="form-subtitle">Share a few details and prepare your personal enquiry.</p><form id="enquiry-form">
-        <div class="form-row"><label>Your name <span>*</span><input name="name" autocomplete="name" required maxlength="100" placeholder="Full name"></label><label>Email address <span>*</span><input name="email" autocomplete="email" type="email" required maxlength="254" placeholder="you@example.com"></label></div>
-        <label>I’m interested in <select name="topic"><option>Fragrance guidance</option><option>Product enquiry</option><option>Gifting</option><option>Brand partnership</option><option>Something else</option></select></label>
-        <label>Fragrance <span class="optional">(optional)</span><select name="product"><option value="">Help me discover</option></select></label>
-        <label>Your message <span>*</span><textarea name="message" rows="5" required minlength="10" maxlength="2500" placeholder="Tell us what you have in mind..."></textarea></label>
-        <p class="form-notice" id="delivery-notice"><i data-icon="info"></i><span>Preview mode: this form prepares a draft only. The client’s contact email has not been connected. Nothing is sent or stored.</span></p>
-        <button class="button button-dark" type="submit" disabled>PREPARE ENQUIRY <span aria-hidden="true">&#8594;</span></button><p class="privacy-note">* Required fields. Your details stay in this page until you choose to share the draft. <a href="#privacy">Privacy details</a></p>
-      </form><section class="draft-panel" id="draft-panel" hidden aria-labelledby="draft-heading"><h3 id="draft-heading" tabindex="-1">Your enquiry is ready to review.</h3><p id="delivery-status" role="status">Nothing has been sent. Copy your draft for now; delivery requires the client’s contact address.</p><label for="draft-text">Enquiry draft</label><textarea readonly id="draft-text" rows="9"></textarea><div class="draft-actions"><button class="button button-outline" type="button" id="copy-enquiry">COPY ENQUIRY</button><a class="button button-dark" id="email-enquiry" hidden>OPEN EMAIL APP &#8594;</a></div><p id="copy-status" role="status"></p></section><noscript><p class="notice">Please enable JavaScript to prepare an enquiry.</p></noscript></div>
+      <div class="contact-copy"><p class="eyebrow">GOOD THINGS START WITH A CONVERSATION</p><h1>A note<br><em>from you.</em></h1><p>A fragrance you're curious about. A gift you want to get just right. Or simply a hello. There's room for all of it here.</p><div class="contact-detail"><span class="eyebrow">WRITE TO US</span><p data-contact-address>Brand contact details will be added before launch.</p></div><div class="contact-flower" aria-hidden="true">&#10035;</div><p class="contact-caption">The beginning of something lovely.</p></div>
+      <div class="contact-form-panel">
+        <h2>Let's talk <em>fragrance.</em></h2>
+        <p id="form-explanation">This concept preview prepares an enquiry draft. Nothing is sent or stored.</p>
+        <form id="enquiry-form">
+          <div class="form-row"><label>Your name <span aria-hidden="true">*</span><input name="name" autocomplete="name" required maxlength="100" placeholder="Alex Morgan"></label><label>Email address <span aria-hidden="true">*</span><input name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com"></label></div>
+          <label>What's on your mind?<select name="topic" id="enquiry-topic"><option>Fragrance guidance</option><option>Product enquiry</option><option>Gifting</option><option>Brand &amp; partnerships</option><option>Something else</option></select></label>
+          <label>A fragrance you have in mind <span class="optional">(optional)</span><select name="product" id="enquiry-product"><option value="">I'm still exploring</option></select></label>
+          <label>Your message <span aria-hidden="true">*</span><textarea name="message" required minlength="10" maxlength="3000" rows="5" placeholder="Tell us a little about what you're looking for..."></textarea></label>
+          <p class="form-privacy">Required fields are marked *. Your details stay in this page; this preview does not collect personal information.</p>
+          <button class="button" type="submit" disabled>Prepare enquiry <span aria-hidden="true">&#8599;</span></button>
+        </form>
+        <section id="enquiry-result" class="enquiry-result" aria-labelledby="draft-heading" hidden><h3 id="draft-heading" tabindex="-1">Your enquiry draft is ready.</h3><p id="draft-status" role="status">Nothing has been sent. Brand contact details must be configured before this enquiry can be delivered.</p><label for="enquiry-draft">Your draft</label><textarea id="enquiry-draft" readonly rows="9"></textarea><div class="draft-actions"><button class="button button-outline" id="copy-draft" type="button">Copy draft</button><a class="button" id="email-draft" hidden>Open email app <span aria-hidden="true">&#8599;</span></a></div><p id="copy-status" role="status"></p></section>
+        <noscript><p>Enable JavaScript to prepare an enquiry draft. This preview has no live contact address yet.</p></noscript>
+      </div>
     </section>
-    <section class="section faq-section"><div><p class="eyebrow">BEFORE WE BEGIN</p><h2>A few helpful answers.</h2></div><div><details><summary>Can I place an order on this website?<span>+</span></summary><p>This website is a fragrance catalogue, not an online shop with checkout. Browse the products and enquire about details. Pricing, current availability, and any purchase arrangements are handled directly with the business once its contact details are connected.</p></details><details><summary>How do I find the right fragrance?<span>+</span></summary><p>Start with a family you enjoy: floral, fruity, fresh, or woody. Read the scent notes on each product page. You can also tell us what you currently wear and what you would like to try next.</p></details><details><summary>Are all the fragrances currently available?<span>+</span></summary><p>This initial catalogue uses real fragrances as sample entries. Listings, bottle sizes, and photographs do not indicate current stock or an authorised retail relationship. The client must confirm its actual range before launch.</p></details><details id="privacy"><summary>What happens to my enquiry details?<span>+</span></summary><p>The form prepares a draft in your browser. It does not submit your details to a server or save them in local storage. Copying a draft puts it on your clipboard. When a contact email is configured, you can open your email app and choose to send it there. No payment details are collected.</p></details></div></section>
-  </main><footer data-footer></footer>
+    <section class="section faq-section"><div><p class="eyebrow">A FEW HELPFUL NOTES</p><h2>Before you <em>say hello.</em></h2></div><div class="faqs"><details><summary>How do I choose a fragrance?<span aria-hidden="true">+</span></summary><p>Start with a scent family you naturally enjoy: fresh, floral, or woody. Each fragrance page describes the mood and notes. For a more personal starting point, choose "Fragrance guidance" in your enquiry.</p></details><details><summary>Can I order through this website?<span aria-hidden="true">+</span></summary><p>This is a browsing and enquiry website, not an online checkout. The collection and bottle sizes are sample content. The brand will confirm actual pricing, availability, and ordering details before launch.</p></details><details><summary>Can I enquire about gifts or partnerships?<span aria-hidden="true">+</span></summary><p>Absolutely. Choose "Gifting" or "Brand &amp; partnerships" and include the occasion, quantity, and timing in your message.</p></details></div></section>
+  </main>
+  <footer class="site-footer" data-footer></footer>
 </body>
 </html>
